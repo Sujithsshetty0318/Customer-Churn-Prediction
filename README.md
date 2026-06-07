@@ -1,6 +1,6 @@
-# Customer Churn Prediction & Web Dashboard
-
-This project is an end-to-end Machine Learning solution to predict customer churn. It includes an exploratory data analysis and model training pipeline, as well as an interactive web dashboard built with Flask to serve the predictions and provide insights through SHAP explainability and Plotly visualizations.
+# Customer Churn Prediction System using Machine Learning
+This project is an end-to-end Machine Learning solution for predicting customer churn in the telecom industry. 
+It includes data preprocessing, exploratory data analysis, model training, and a Flask-based web dashboard for real-time predictions, customer analytics, and interactive visualizations.
 
 ##  Features
 
@@ -26,8 +26,6 @@ This project is an end-to-end Machine Learning solution to predict customer chur
 ├── app_enhanced.py                 # Flask web application and API endpoints
 ├── Model.ipynb                     # Jupyter notebook for EDA, data preprocessing, and model training
 ├── customer_churn_prediction.csv   # Primary dataset
-├── evaluation_report.md            # Detailed model evaluation and metrics
-├── project_presentation_guide.md   # Guide for presenting the project
 ├── requirements.txt                # Python dependencies
 └── templates/                      # HTML templates for the Flask application
     ├── dashboard.html
@@ -92,4 +90,4 @@ You can make programmatic requests to the API for predictions:
   "OnlineSecurity": "No"
 }
 ```
-Author: Shishir D
+Author: Sujith S Shetty
